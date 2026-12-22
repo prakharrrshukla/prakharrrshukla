@@ -30,7 +30,7 @@ I’m a Computer and Autonomous Systems Engineering student at **UOWD**. I build
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="art/07.svg" width="100%" alt="FireHaven"/><br/><br/>I integrated navigation and live communication for a fire-response scouting drone. Our team demonstrated the prototype at the UOWD Innovation Fair.</td>
+<td width="50%" valign="top"><img src="art/firehaven-drone.svg" width="100%" alt="FireHaven"/><br/><br/>I integrated navigation and live communication for a fire-response scouting drone. Our team demonstrated the prototype at the UOWD Innovation Fair.</td>
 <td width="50%" valign="top"><img src="art/09.svg" width="100%" alt="Project Aetherion"/><br/><br/>I helped build a VTOL aircraft that transitioned from hover to fixed-wing flight and followed preset routes.</td>
 </tr>
 <tr>
