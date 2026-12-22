@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="170" viewBox="0 0 1040 170" color="#ffbd73">
+<style>
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes flow{to{stroke-dashoffset:-100}}
+@keyframes pulse{to{opacity:.23}}
+@keyframes scan{to{transform:translateX(280px)}}
+@keyframes rise{to{transform:translateY(-14px)}}
+.flow{stroke-dasharray:12 38}
+@media (prefers-reduced-motion:no-preference){
+.spin{transform-origin:840px 85px;animation:spin 6s linear infinite}
+.flow{animation:flow 4s linear infinite}
+.pulse{animation:pulse 1.7s ease-in-out infinite alternate}
+.scan{animation:scan 4s ease-in-out infinite alternate}
+.rise{animation:rise 2.6s ease-in-out infinite alternate}
+}
+</style>
+<defs><radialGradient id="light" cx="82%" cy="55%" r="50%"><stop stop-color="#ffbd73" stop-opacity=".15"/><stop offset="1" stop-color="#ffbd73" stop-opacity="0"/></radialGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#abcaff" opacity=".22"/></pattern></defs>
+<rect width="100%" height="100%" rx="18" fill="#0b1120"/><rect width="100%" height="100%" rx="18" fill="url(#light)"/><rect x="58%" width="42%" height="100%" fill="url(#grid)"/>
+<text x="43" y="57" font-family="monospace" font-weight="normal" letter-spacing="2" font-size="20" fill="#ffbd73">08  /  STRATEGY TESTING</text><text x="41" y="126" font-family="Arial, sans-serif" font-weight="bold" letter-spacing="-1.5" font-size="55" fill="#f6f9ff">Backtest Pro</text><path d="M685 129L726 98L758 109L798 57L857 86L906 47L939 61L986 27" stroke="currentColor" stroke-width="3" fill="none" opacity="0.38" class=""/><path d="M685 129L726 98L758 109L798 57L857 86L906 47L939 61L986 27" stroke="white" stroke-width="3" fill="none" opacity="1" class="flow"/><path d="M685 135L726 121L758 125L798 102L857 109L906 82L939 93L986 71" stroke="#a2adcb" stroke-width="2" fill="none" opacity="1" class=""/><g class="scan"><path d="M696 24V146" stroke="currentColor" stroke-width="2" fill="none" opacity="1" class=""/><path d="M688 24V146" stroke="currentColor" stroke-width="14" fill="none" opacity="0.12" class=""/></g></svg>

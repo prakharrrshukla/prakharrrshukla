@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="170" viewBox="0 0 1040 170" color="#83baff">
+<style>
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes flow{to{stroke-dashoffset:-100}}
+@keyframes pulse{to{opacity:.23}}
+@keyframes scan{to{transform:translateX(280px)}}
+@keyframes rise{to{transform:translateY(-14px)}}
+.flow{stroke-dasharray:12 38}
+@media (prefers-reduced-motion:no-preference){
+.spin{transform-origin:840px 85px;animation:spin 6s linear infinite}
+.flow{animation:flow 4s linear infinite}
+.pulse{animation:pulse 1.7s ease-in-out infinite alternate}
+.scan{animation:scan 4s ease-in-out infinite alternate}
+.rise{animation:rise 2.6s ease-in-out infinite alternate}
+}
+</style>
+<defs><radialGradient id="light" cx="82%" cy="55%" r="50%"><stop stop-color="#83baff" stop-opacity=".15"/><stop offset="1" stop-color="#83baff" stop-opacity="0"/></radialGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#abcaff" opacity=".22"/></pattern></defs>
+<rect width="100%" height="100%" rx="18" fill="#0b1120"/><rect width="100%" height="100%" rx="18" fill="url(#light)"/><rect x="58%" width="42%" height="100%" fill="url(#grid)"/>
+<text x="43" y="57" font-family="monospace" font-weight="normal" letter-spacing="2" font-size="20" fill="#83baff">03  /  SMART MOBILITY</text><text x="41" y="126" font-family="Arial, sans-serif" font-weight="bold" letter-spacing="-1.5" font-size="55" fill="#f6f9ff">NodeFlow</text><path d="M674 42H747L833 128H991M674 128H747L833 42H991" stroke="currentColor" stroke-width="3" fill="none" opacity="0.38" class=""/><path d="M674 42H747L833 128H991M674 128H747L833 42H991" stroke="white" stroke-width="3" fill="none" opacity="1" class="flow"/><circle cx="695" cy="42" r="12" fill="currentColor" class=""/><circle cx="695" cy="42" r="6" fill="#101628" class=""/><circle cx="695" cy="128" r="12" fill="currentColor" class=""/><circle cx="695" cy="128" r="6" fill="#101628" class=""/><circle cx="790" cy="85" r="12" fill="currentColor" class=""/><circle cx="790" cy="85" r="6" fill="#101628" class=""/><circle cx="942" cy="42" r="12" fill="currentColor" class=""/><circle cx="942" cy="42" r="6" fill="#101628" class=""/><circle cx="942" cy="128" r="12" fill="currentColor" class=""/><circle cx="942" cy="128" r="6" fill="#101628" class=""/></svg>
