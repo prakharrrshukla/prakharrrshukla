@@ -28,15 +28,16 @@ I’m a Computer and Autonomous Systems Engineering student at **UOWD**. I build
 
 ## Field projects & simulations
 
-![FireHaven, Aetherion, StockBattle and NodeFlow](art/07.svg)
-
-**FireHaven** · I integrated navigation and live communication for a fire-response scouting drone. Our team demonstrated the prototype at the UOWD Innovation Fair.
-
-**Project Aetherion** · I helped build a VTOL aircraft that transitioned from hover to fixed-wing flight and followed preset routes.
-
-**StockBattle** · I built a trading simulator for the UOWD Finance Society. WebSockets kept prices and leaderboards in sync for 10+ teams.
-
-**NodeFlow** · I designed a school shuttle dispatch system with NFC handoff checks and presented it at the RTA Bounty Challenge.
+<table>
+<tr>
+<td width="50%" valign="top"><img src="art/07.svg" width="100%" alt="FireHaven"/><br/><br/>I integrated navigation and live communication for a fire-response scouting drone. Our team demonstrated the prototype at the UOWD Innovation Fair.</td>
+<td width="50%" valign="top"><img src="art/09.svg" width="100%" alt="Project Aetherion"/><br/><br/>I helped build a VTOL aircraft that transitioned from hover to fixed-wing flight and followed preset routes.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="art/10.svg" width="100%" alt="StockBattle"/><br/><br/>I built a trading simulator for the UOWD Finance Society. WebSockets kept prices and leaderboards in sync for 10+ teams.</td>
+<td width="50%" valign="top"><img src="art/11.svg" width="100%" alt="NodeFlow"/><br/><br/>I designed a school shuttle dispatch system with NFC handoff checks and presented it at the RTA Bounty Challenge.</td>
+</tr>
+</table>
 
 ![](art/08.svg)
 
